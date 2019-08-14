@@ -10,4 +10,3 @@
             Server.Send(handler, "This is a response to client!!");
             Server.Close(handler);
         }
-    }
